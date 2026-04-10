@@ -1,6 +1,6 @@
 # SBTI Clone
 
-独立复刻版目录，不依赖 `akasha` 或 `akasha-frontend`。
+独立复刻版目录
 
 ## 目录
 
